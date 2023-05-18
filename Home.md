@@ -40,31 +40,29 @@ circuitos integrados (chips), ni tarjetas con microcontroladores, ni dip switch 
 
 ## Equipos y componentes necesarios
 
-8 Resistencias
+<html>
+<body>
+<!--StartFragment-->
 
-2 resistencias de 10 ohm
-2 resistencias de 100k ohm
-4 resistencias de 1k ohm
+Número | Componente
+-- | --
+2 | Resistencias de 10 ohm
+2 | Resistencias de 100k ohm
+4 | Resistencias de 1k ohm
+2 | Diodos de tipo zener de 7.5 V
+2 | Fotoresistores
+4 | Transistores de tipo BC547
+2 | LED
+2 | Motores de rango 3V-16V
+2 | Botones para protoboard
+1 | Protoboard
+2 | Fuentes de voltaje (baterías de 9V)
+2 | Metros de cable
+6 | Caimanes
+12 | Jumpers
 
-2 diodos de tipo zener de 7.5 V
+<br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>
 
-2 fotoresistores
-
-4 transistores de tipo BC547
-
-2 led
-
-2 motores de rango 3V-16V
-
-2 Botones para protoboard
-
-1 Protoboard
-
-2 fuentes de voltaje (baterias de 9 V)
-
-2 metros de cable
-
-6 Caimanes
-
-12 Jumpers
 ## Rubrica de Evaluación
