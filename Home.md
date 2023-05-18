@@ -66,3 +66,4 @@ Número | Componente
 </html>
 
 ## Rubrica de Evaluación
+![image](https://github.com/MrSanx/WALL-E/assets/66882366/4890dd29-2c5c-40c0-b446-826567ba9059)
