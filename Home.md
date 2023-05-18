@@ -6,6 +6,8 @@ Miguel Angel Chachati Ramirez -0000232998
 Nicolas Orbegozo Verdugo - 0000112321
 
 Juan Jose Rincon Pardo - 0000199562
+
+
 ## Video explicativo de Fotodiodo y Fototransistor
 https://unisabanaedu.sharepoint.com/sites/Solo372/_layouts/15/stream.aspx?id=%2Fsites%2FSolo372%2FShared%20Documents%2FGeneral%2FRecordings%2FMeeting%20in%20_General_-20230518_075139-Meeting%20Recording%2Emp4
 
@@ -16,6 +18,10 @@ https://unisabanaedu.sharepoint.com/sites/Solo372/_layouts/15/stream.aspx?id=%2F
 •	Realizar una simulación en el programa "Proteus", verificando el correcto funcionamiento del circuito y verificar las condiciones teóricas iniciales.
 
 •	Diseñar una carcasa que soporte los componentes del circuito y que tenga un aspecto de robot parecido a wall-e.
+
+•	Familiarizarse con los componentes electrónicos básicos utilizados en circuitos, como resistencias, diodos, fotoresistores, transistores, LED, motores y botones.
+•	Aprender a identificar y reconocer los valores y características de los componentes, como resistencia, voltaje y corriente.
+•	Comprender los principios de funcionamiento de los componentes y su papel en un circuito eléctrico.
 
 ## Requisitos
 
