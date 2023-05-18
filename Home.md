@@ -20,7 +20,9 @@ https://unisabanaedu.sharepoint.com/sites/Solo372/_layouts/15/stream.aspx?id=%2F
 •	Diseñar una carcasa que soporte los componentes del circuito y que tenga un aspecto de robot parecido a wall-e.
 
 •	Familiarizarse con los componentes electrónicos básicos utilizados en circuitos, como resistencias, diodos, fotoresistores, transistores, LED, motores y botones.
+
 •	Aprender a identificar y reconocer los valores y características de los componentes, como resistencia, voltaje y corriente.
+
 •	Comprender los principios de funcionamiento de los componentes y su papel en un circuito eléctrico.
 
 ## Requisitos
