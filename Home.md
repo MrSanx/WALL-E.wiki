@@ -10,7 +10,9 @@ Juan Jose Rincon Pardo - 0000199562
 ## Objetivos
 
 •	Proponer un diseño de circuito que permita el movimiento del robot (Wall-e) bajo el efecto de una luz incidente.
+
 •	Realizar una simulación en el programa "Proteus", verificando el correcto funcionamiento del circuito y verificar las condiciones teóricas iniciales.
+
 •	Diseñar una carcasa que soporte los componentes del circuito y que tenga un aspecto de robot parecido a wall-e.
 
 ## Requisitos
